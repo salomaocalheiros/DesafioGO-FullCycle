@@ -1,8 +1,8 @@
-﻿# DesafioGO FullCycle
+# DesafioGO FullCycle
 
 ![Dockerfile](https://img.shields.io/badge/Docker-2496ED?style=flat-square)
 
-> RepositÃ³rio do projeto **DesafioGO FullCycle**.
+> Repositório do projeto **DesafioGO FullCycle**.
 
 ## Tecnologias
 
@@ -10,11 +10,11 @@
 
 ## Como rodar
 
-### PrÃ©-requisitos
+### Pré-requisitos
 
 - Docker instalado
 
-### InstalaÃ§Ã£o
+### Instalação
 
 ```bash
 git clone https://github.com/salomaocalheiros/DesafioGO-FullCycle.git
@@ -22,7 +22,7 @@ cd DesafioGO-FullCycle
 docker build -t app .
 ```
 
-### ExecuÃ§Ã£o
+### Execução
 
 ```bash
 docker run --rm app
@@ -37,10 +37,10 @@ DesafioGO-FullCycle/
 └── README.md
 ```
 
-## ContribuiÃ§Ã£o
+## Contribuição
 
-ContribuiÃ§Ãµes sÃ£o bem-vindas. Abra uma issue ou envie um pull request.
+Contribuições são bem-vindas. Abra uma issue ou envie um pull request.
 
 ---
 
-**Autor:** [SalomÃ£o Calheiros](https://github.com/salomaocalheiros)
+**Autor:** [Salomão Calheiros](https://github.com/salomaocalheiros)

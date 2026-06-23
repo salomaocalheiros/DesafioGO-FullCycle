@@ -1,21 +1,46 @@
-# DesafioGO-FullCycle
-Esse desafio é muito empolgante principalmente se você nunca trabalhou com a linguagem Go!
-Você terá que publicar uma imagem no docker hub. Quando executarmos:
+﻿# DesafioGO FullCycle
 
-docker run manscalh/fullcycle
+![Dockerfile](https://img.shields.io/badge/Docker-2496ED?style=flat-square)
 
-Temos que ter o seguinte resultado: Full Cycle Rocks!!
+> RepositÃ³rio do projeto **DesafioGO FullCycle**.
 
-Se você perceber, essa imagem apenas realiza um print da mensagem como resultado final, logo, vale a pena dar uma conferida no próprio site da Go Lang para aprender como fazer um "olá mundo".
+## Tecnologias
 
-Lembrando que a Go Lang possui imagens oficiais prontas, vale a pena consultar o Docker Hub.
+- Dockerfile
 
-3) A imagem de nosso projeto Go precisa ter menos de 2MB =)
+## Como rodar
 
-Dica: No vídeo de introdução sobre o Docker quando falamos sobre o sistema de arquivos em camadas, apresento uma imagem "raiz", talvez seja uma boa utilizá-la.
+### PrÃ©-requisitos
 
-Suba o projeto em um repositório Git remoto e coloque o link da imagem que subiu no Docker Hub.
+- Docker instalado
 
-https://hub.docker.com/repository/docker/manscalh/fullcycle
+### InstalaÃ§Ã£o
 
-Compartilhe o 
+```bash
+git clone https://github.com/salomaocalheiros/DesafioGO-FullCycle.git
+cd DesafioGO-FullCycle
+docker build -t app .
+```
+
+### ExecuÃ§Ã£o
+
+```bash
+docker run --rm app
+```
+
+## Estrutura do projeto
+
+```
+DesafioGO-FullCycle/
+├── Dockerfile
+├── first.go
+└── README.md
+```
+
+## ContribuiÃ§Ã£o
+
+ContribuiÃ§Ãµes sÃ£o bem-vindas. Abra uma issue ou envie um pull request.
+
+---
+
+**Autor:** [SalomÃ£o Calheiros](https://github.com/salomaocalheiros)
